@@ -8,6 +8,6 @@ I no longer type code, I talk it into existence. I do still type emails that sta
 - 🥇 **[Copenhagen Bioinformatics Hackathon 2021 – Protein Edition](https://github.com/Rusiek/optimal-ph)**\
   Winning machine learning model predicting the optimal pH for enzyme activity.
 - 🥇 **[BITEhack 2023 – Classic category](https://github.com/Rusiek/BITE_HACK)**\
-  Winning project: LevelMind, a learning web app that recommends tasks to users, with user and task ratings driven by a simple unsupervised ML approach.
+  Learning web app recommending tasks to users with unsupervised ML.
 
 Want to get in touch? Good luck.
