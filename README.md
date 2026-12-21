@@ -1,8 +1,13 @@
-# Hello folks! ![](https://komarev.com/ghpvc/?username=Rusiek)
-My name is Szymon Rusiecki and I am Computer Science student at AGH UST. What can you find on my repository and I am proud of?
-- Project from Copenhagen Bioinformatics Hackathon 2021 Protein Edition in the category Predict optimal pH for enzyme activity - Winning machine learning model
-  - <a href="https://github.com/Rusiek/optimal-ph"> <img align="center" src="https://github-readme-stats-rusiek.vercel.app/api/pin/?username=Rusiek&&theme=react&repo=optimal-ph" /> </a>
-- Project from BiteHack 2023 in the classic category - Winning model for recommending tasks to users inspired by an unsupervised learning approach
-  - <a href="https://github.com/Rusiek/BITE_HACK"> <img align="center" src="https://github-readme-stats-rusiek.vercel.app/api/pin/?username=Rusiek&theme=react&repo=BITE_HACK" /> </a>
+# G'day mate, Rusiek here!
 
-<a href=""> <img align="center" src="https://github-readme-stats-rusiek.vercel.app/api/top-langs/?username=Rusiek&theme=react&layout=compact&langs_count=8&hide=jupyter%20notebook" /> </a>
+Senior Software Consultant @ Capgemini by day, PhD student @ AGH by night, professional meeting attendee in between.
+I no longer type code, I talk it into existence. I do still type emails that start with *"as discussed"*.
+
+## Back when I could still code
+
+- 🥇 **[Copenhagen Bioinformatics Hackathon 2021 – Protein Edition](https://github.com/Rusiek/optimal-ph)**\
+  Winning machine learning model predicting the optimal pH for enzyme activity.
+- 🥇 **[BITEhack 2023 – Classic category](https://github.com/Rusiek/BITE_HACK)**\
+  Winning project: LevelMind, a learning web app that recommends tasks to users, with user and task ratings driven by a simple unsupervised ML approach.
+
+Want to get in touch? Good luck.
