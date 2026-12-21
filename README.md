@@ -5,6 +5,4 @@ My name is Szymon Rusiecki and I am Computer Science student at AGH UST. What ca
 - Project from BiteHack 2023 in the classic category - Winning model for recommending tasks to users inspired by an unsupervised learning approach
   - <a href="https://github.com/Rusiek/BITE_HACK"> <img align="center" src="https://github-readme-stats-rusiek.vercel.app/api/pin/?username=Rusiek&theme=react&repo=BITE_HACK" /> </a>
 
-Also you can find here programs that I created to help other students from my year to study or presentations for Studencki Festiwal Informatyczny for the 17th and 18th editions.
-
 <a href=""> <img align="center" src="https://github-readme-stats-rusiek.vercel.app/api/top-langs/?username=Rusiek&theme=react&layout=compact&langs_count=8&hide=jupyter%20notebook" /> </a>
