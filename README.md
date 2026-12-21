@@ -1,7 +1,10 @@
 # G'day mate, Rusiek here!
 
-Senior Software Consultant @ Capgemini by day, PhD student @ AGH by night.
-I no longer type code, I talk it into existence. I do still type emails that start with *"as discussed"*.
+Senior AI Consultant @ Capgemini by day,\
+PhD student @ AGH by night.
+
+I no longer type code, I speak it into existence.\
+I do still type emails that start with *"as discussed"*.
 
 ## Back when I could still code
 
