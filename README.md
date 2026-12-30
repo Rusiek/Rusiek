@@ -10,7 +10,7 @@ I do still type emails that start with *"as discussed"*.
 
 🥉 **[DARPA Triage Challenge – Team Chiron, Carnegie Mellon University](https://www.darpa.mil/research/challenges/darpa-triage-challenge)**\
 Robots do the looking, a Bayesian network holds the medical knowledge, medics make the call.\
-Paper: [ICRA 2026](https://doi.org/10.1109/ICRA57385.2026.11696894) `CORE A*` · Workshop version: [NeurIPS 2025](https://arxiv.org/abs/2512.18908)
+_Published at [ICRA 2026](https://doi.org/10.1109/ICRA57385.2026.11696894) (CORE A\*) and at a [NeurIPS 2025 workshop](https://arxiv.org/abs/2512.18908)._
 
 ## Back in our organic era
 
