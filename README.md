@@ -17,4 +17,6 @@ LevelMind, a learning app where every task is an opponent with its own rating. F
 🥈 **[International Tournament of Young Mathematicians 2020 – Team Poland](https://github.com/Rusiek/ITYM-2020)**\
 Twelve pages of integrals on how much juice you lose when you tilt the glass.
 
-Want to get in touch? Good luck.
+## Want to get in touch?
+
+Good luck.
