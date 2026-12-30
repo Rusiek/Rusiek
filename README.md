@@ -16,6 +16,9 @@ _Published at [ICRA 2026](https://doi.org/10.1109/ICRA57385.2026.11696894) (CORE
 
 ## Early in our so-called software factory era (2026–2027)
 
+*0% hand-typed. Every five minutes it checks if it needs me. Usually it doesn't.*\
+*It once raised 4,700 alerts about one unplugged drive. There is a rule about that now.*
+
 🚧 **Name That LLM – Kaggle** *(in progress)*\
 AI agents working out which AI wrote the text. 18 suspects, no confessions.
 
