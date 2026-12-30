@@ -1,8 +1,6 @@
-Senior AI Consultant @ Capgemini by day,\
-PhD student @ AGH by night.
-
-I no longer type code, I speak it into existence.\
-I do still type emails that start with *"as discussed"*.
+> [!NOTE]
+> <p align="center"><b>Senior AI Consultant @ Capgemini by day,<br>PhD student @ AGH by night.</b></p>
+> <p align="center"><b><i>My agents wait for my approval.<br>I wait for Reviewer 2's.</i></b></p>
 
 ## Survived peer review (2024–present)
 
