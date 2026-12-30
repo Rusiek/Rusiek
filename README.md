@@ -37,4 +37,4 @@ Twelve pages of integrals on how much juice you lose when you tilt the glass.
 
 ## Want to Get in Touch?
 
-Good luck. 🙂
+Good luck 🙃
