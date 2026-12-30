@@ -27,7 +27,8 @@ AI agents shaving qubits and gates off quantum circuits, and a verifier that kee
 
 ## Back in our organic era (2018–2024)
 
-*100% hand-typed. May contain traces of Stack Overflow.*
+*100% hand-typed. May contain traces of Stack Overflow.*\
+*A code monkey once deleted the .gitignore. It was back three hours later.*
 
 🥇 **[Copenhagen Bioinformatics Hackathon 2021 – Protein Edition](https://github.com/Rusiek/optimal-ph)**\
 Give it a protein sequence and it tells you how acidic that enzyme likes its workplace.
