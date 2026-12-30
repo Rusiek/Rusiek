@@ -16,7 +16,7 @@ _Published at [ICRA 2026](https://doi.org/10.1109/ICRA57385.2026.11696894) (CORE
 
 ## Early in our so-called software factory era (2026–2027)
 
-*0% hand-typed. Every five minutes it checks if it needs me. Usually it doesn't.*\
+*No keyboard, no mouse. Every five minutes it checks if it needs me. Usually it doesn't.*\
 *It once raised 4,700 alerts about one unplugged drive. There is a rule about that now.*
 
 🚧 **Name That LLM – Kaggle** *(in progress)*\
@@ -27,7 +27,7 @@ AI agents shaving qubits and gates off quantum circuits, and a verifier that kee
 
 ## Back in our organic era (2018–2024)
 
-*100% hand-typed. May contain traces of Stack Overflow.*\
+*All you needed was a keyboard, a mouse and Stack Overflow. Copy long enough and they'd make you a senior.*\
 *A code monkey once deleted the .gitignore. It was back three hours later.*
 
 🥇 **[Copenhagen Bioinformatics Hackathon 2021 – Protein Edition](https://github.com/Rusiek/optimal-ph)**\
