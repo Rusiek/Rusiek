@@ -1,5 +1,3 @@
-# G'day mate, Rusiek here!
-
 Senior AI Consultant @ Capgemini by day,\
 PhD student @ AGH by night.
 
