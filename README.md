@@ -6,6 +6,12 @@ PhD student @ AGH by night.
 I no longer type code, I speak it into existence.\
 I do still type emails that start with *"as discussed"*.
 
+## Survived peer review
+
+🥉 **[DARPA Triage Challenge – Team Chiron, Carnegie Mellon University](https://www.darpa.mil/research/challenges/darpa-triage-challenge)**\
+Robots do the looking, a Bayesian network holds the medical knowledge, medics make the call.\
+Paper: [ICRA 2026](https://doi.org/10.1109/ICRA57385.2026.11696894) `CORE A*` · Workshop version: [NeurIPS 2025](https://arxiv.org/abs/2512.18908)
+
 ## Back in our organic era
 
 🥇 **[Copenhagen Bioinformatics Hackathon 2021 – Protein Edition](https://github.com/Rusiek/optimal-ph)**\
