@@ -12,6 +12,14 @@ I do still type emails that start with *"as discussed"*.
 Robots do the looking, a Bayesian network holds the medical knowledge, medics make the call.\
 _Published at [ICRA 2026](https://doi.org/10.1109/ICRA57385.2026.11696894) (CORE A\*) and at a [NeurIPS 2025 workshop](https://arxiv.org/abs/2512.18908)._
 
+## Early in our software factory era
+
+🚧 **Name That LLM – Kaggle** *(in progress)*\
+AI agents working out which AI wrote the text. 18 suspects, no confessions.
+
+🚧 **Google Quantum AI: Verifiable Quantum Circuit Compilation – Kaggle** *(in progress)*\
+AI agents shaving qubits and gates off quantum circuits, and a verifier that keeps them honest.
+
 ## Back in our organic era
 
 🥇 **[Copenhagen Bioinformatics Hackathon 2021 – Protein Edition](https://github.com/Rusiek/optimal-ph)**\
