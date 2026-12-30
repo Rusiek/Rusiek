@@ -20,7 +20,9 @@ AI agents working out which AI wrote the text. 18 suspects, no confessions.
 🚧 **Google Quantum AI: Verifiable Quantum Circuit Compilation – Kaggle** *(in progress)*\
 AI agents shaving qubits and gates off quantum circuits, and a verifier that keeps them honest.
 
-## Back in our organic era
+## Back in our organic era (2018–2024)
+
+*100% hand-typed. May contain traces of Stack Overflow.*
 
 🥇 **[Copenhagen Bioinformatics Hackathon 2021 – Protein Edition](https://github.com/Rusiek/optimal-ph)**\
 Give it a protein sequence and it tells you how acidic that enzyme likes its workplace.
